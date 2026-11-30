@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-11-29T16:43:22.490590+00:00",
+  "generated_at": "2026-11-30T19:49:41.052357+00:00",
   "settings": {
     "default_location": "Israel",
     "default_email": "jackamichai@gmail.com",
@@ -9,11 +9,11 @@
     "llm_provider": "anthropic"
   },
   "stats": {
-    "total_jobs": 2035,
-    "scored_jobs": 2035,
+    "total_jobs": 2037,
+    "scored_jobs": 2037,
     "high_match_jobs": 0,
     "portals_active": 7,
-    "last_scan_at": "2026-11-29T16:43:22.416856+00:00"
+    "last_scan_at": "2026-11-30T19:49:40.941145+00:00"
   },
   "portals": [
     {
@@ -23,7 +23,7 @@
       "board_url": "https://boards.greenhouse.io/anthropic",
       "company": "Anthropic",
       "is_active": true,
-      "last_scanned_at": "2026-11-29T16:42:47.397767+00:00",
+      "last_scanned_at": "2026-11-30T19:49:07.910754+00:00",
       "last_error": null,
       "created_at": "2026-05-18T10:57:37+00:00"
     },
@@ -34,7 +34,7 @@
       "board_url": "https://jobs.lever.co/lightricks",
       "company": "Lightricks",
       "is_active": true,
-      "last_scanned_at": "2026-11-29T16:43:03.660438+00:00",
+      "last_scanned_at": "2026-11-30T19:49:22.043054+00:00",
       "last_error": null,
       "created_at": "2026-05-18T10:57:37+00:00"
     },
@@ -45,7 +45,7 @@
       "board_url": "https://boards.greenhouse.io/mondaycom",
       "company": "Monday.com",
       "is_active": true,
-      "last_scanned_at": "2026-11-29T16:43:06.043731+00:00",
+      "last_scanned_at": "2026-11-30T19:49:26.522753+00:00",
       "last_error": null,
       "created_at": "2026-05-18T10:57:37+00:00"
     },
@@ -56,7 +56,7 @@
       "board_url": "https://boards.greenhouse.io/outbrain",
       "company": "Outbrain",
       "is_active": true,
-      "last_scanned_at": "2026-11-29T16:43:22.416856+00:00",
+      "last_scanned_at": "2026-11-30T19:49:40.941145+00:00",
       "last_error": null,
       "created_at": "2026-05-18T10:57:37+00:00"
     },
@@ -67,7 +67,7 @@
       "board_url": "https://boards.greenhouse.io/riskified",
       "company": "Riskified",
       "is_active": true,
-      "last_scanned_at": "2026-11-29T16:43:03.929950+00:00",
+      "last_scanned_at": "2026-11-30T19:49:22.450066+00:00",
       "last_error": null,
       "created_at": "2026-05-18T10:57:37+00:00"
     },
@@ -78,7 +78,7 @@
       "board_url": "https://boards.greenhouse.io/vercel",
       "company": "Vercel",
       "is_active": true,
-      "last_scanned_at": "2026-11-29T16:43:03.994083+00:00",
+      "last_scanned_at": "2026-11-30T19:49:22.253161+00:00",
       "last_error": null,
       "created_at": "2026-05-18T10:57:37+00:00"
     },
@@ -89,16 +89,52 @@
       "board_url": "https://job-boards.greenhouse.io/wix",
       "company": "Wix",
       "is_active": true,
-      "last_scanned_at": "2026-11-29T16:43:03.651307+00:00",
+      "last_scanned_at": "2026-11-30T19:49:21.808697+00:00",
       "last_error": null,
       "created_at": "2026-05-18T10:57:37+00:00"
     }
   ],
   "jobs": [
     {
+      "id": 2037,
+      "company": "Vercel",
+      "title": "Security Software Engineer, Detection & Response",
+      "location": "Remote - United States",
+      "url": "https://job-boards.greenhouse.io/vercel/jobs/6273062004",
+      "scraped_at": "2026-11-30T19:49:22+00:00",
+      "posted_at": null,
+      "relevance_score": 0,
+      "tech_score": 0,
+      "experience_score": 0,
+      "geography_score": 0,
+      "brief": "- LLM transport error: RuntimeError\n- Job retained for retry on next scan.",
+      "analyzed_at": "2026-11-30T19:49:40.996413+00:00",
+      "notified": false,
+      "dismissed": false,
+      "starred": false
+    },
+    {
+      "id": 2036,
+      "company": "Anthropic",
+      "title": "GTM Strategy and Operations, EMEA",
+      "location": "London, UK",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5481221008",
+      "scraped_at": "2026-11-30T19:49:07+00:00",
+      "posted_at": null,
+      "relevance_score": 0,
+      "tech_score": 0,
+      "experience_score": 0,
+      "geography_score": 0,
+      "brief": "- LLM transport error: RuntimeError\n- Job retained for retry on next scan.",
+      "analyzed_at": "2026-11-30T19:49:40.988413+00:00",
+      "notified": false,
+      "dismissed": false,
+      "starred": false
+    },
+    {
       "id": 2035,
       "company": "Riskified",
-      "title": "Senior Machine Learning Engineer",
+      "title": "Machine Learning Engineer",
       "location": "Tel Aviv",
       "url": "https://www.riskified.com/careers/job-description/?gh_jid=8957965002",
       "scraped_at": "2026-11-29T15:56:00+00:00",
@@ -1088,7 +1124,7 @@
     {
       "id": 1980,
       "company": "Anthropic",
-      "title": "[Paris] Applied AI Architect, Industries",
+      "title": "Applied AI Architect, Industries",
       "location": "Paris, France",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5482967008",
       "scraped_at": "2026-11-18T16:02:13+00:00",
@@ -9055,42 +9091,6 @@
       "geography_score": 0,
       "brief": "- LLM transport error: RuntimeError\n- Job retained for retry on next scan.",
       "analyzed_at": "2026-09-30T13:09:37.654708+00:00",
-      "notified": false,
-      "dismissed": false,
-      "starred": false
-    },
-    {
-      "id": 1537,
-      "company": "Anthropic",
-      "title": "Research Engineer / Performance Engineer, RL Distributed Systems",
-      "location": "San Francisco, CA | New York City, NY | Seattle, WA",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5438030008",
-      "scraped_at": "2026-09-30T13:09:02+00:00",
-      "posted_at": null,
-      "relevance_score": 0,
-      "tech_score": 0,
-      "experience_score": 0,
-      "geography_score": 0,
-      "brief": "- LLM transport error: RuntimeError\n- Job retained for retry on next scan.",
-      "analyzed_at": "2026-09-30T13:09:37.650683+00:00",
-      "notified": false,
-      "dismissed": false,
-      "starred": false
-    },
-    {
-      "id": 1536,
-      "company": "Anthropic",
-      "title": "Policy Advocacy - Political Research",
-      "location": "San Francisco, CA",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5435471008",
-      "scraped_at": "2026-09-30T13:09:02+00:00",
-      "posted_at": null,
-      "relevance_score": 0,
-      "tech_score": 0,
-      "experience_score": 0,
-      "geography_score": 0,
-      "brief": "- LLM transport error: RuntimeError\n- Job retained for retry on next scan.",
-      "analyzed_at": "2026-09-30T13:09:37.646813+00:00",
       "notified": false,
       "dismissed": false,
       "starred": false
