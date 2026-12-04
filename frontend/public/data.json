@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-04T15:30:32.841537+00:00",
+  "generated_at": "2026-12-04T16:39:04.640393+00:00",
   "settings": {
     "default_location": "Israel",
     "default_email": "jackamichai@gmail.com",
@@ -9,11 +9,11 @@
     "llm_provider": "anthropic"
   },
   "stats": {
-    "total_jobs": 2095,
-    "scored_jobs": 2095,
+    "total_jobs": 2097,
+    "scored_jobs": 2097,
     "high_match_jobs": 0,
     "portals_active": 7,
-    "last_scan_at": "2026-12-04T15:30:32.679172+00:00"
+    "last_scan_at": "2026-12-04T16:39:04.524597+00:00"
   },
   "portals": [
     {
@@ -23,7 +23,7 @@
       "board_url": "https://boards.greenhouse.io/anthropic",
       "company": "Anthropic",
       "is_active": true,
-      "last_scanned_at": "2026-12-04T15:29:59.074871+00:00",
+      "last_scanned_at": "2026-12-04T16:38:31.369313+00:00",
       "last_error": null,
       "created_at": "2026-05-18T10:57:37+00:00"
     },
@@ -34,7 +34,7 @@
       "board_url": "https://jobs.lever.co/lightricks",
       "company": "Lightricks",
       "is_active": true,
-      "last_scanned_at": "2026-12-04T15:30:15.161001+00:00",
+      "last_scanned_at": "2026-12-04T16:38:47.603888+00:00",
       "last_error": null,
       "created_at": "2026-05-18T10:57:37+00:00"
     },
@@ -45,7 +45,7 @@
       "board_url": "https://boards.greenhouse.io/mondaycom",
       "company": "Monday.com",
       "is_active": true,
-      "last_scanned_at": "2026-12-04T15:30:17.817733+00:00",
+      "last_scanned_at": "2026-12-04T16:38:50.052814+00:00",
       "last_error": null,
       "created_at": "2026-05-18T10:57:37+00:00"
     },
@@ -56,7 +56,7 @@
       "board_url": "https://boards.greenhouse.io/outbrain",
       "company": "Outbrain",
       "is_active": true,
-      "last_scanned_at": "2026-12-04T15:30:32.679172+00:00",
+      "last_scanned_at": "2026-12-04T16:39:04.524597+00:00",
       "last_error": null,
       "created_at": "2026-05-18T10:57:37+00:00"
     },
@@ -67,7 +67,7 @@
       "board_url": "https://boards.greenhouse.io/riskified",
       "company": "Riskified",
       "is_active": true,
-      "last_scanned_at": "2026-12-04T15:30:14.112737+00:00",
+      "last_scanned_at": "2026-12-04T16:38:45.965027+00:00",
       "last_error": null,
       "created_at": "2026-05-18T10:57:37+00:00"
     },
@@ -78,7 +78,7 @@
       "board_url": "https://boards.greenhouse.io/vercel",
       "company": "Vercel",
       "is_active": true,
-      "last_scanned_at": "2026-12-04T15:30:13.893506+00:00",
+      "last_scanned_at": "2026-12-04T16:38:45.721583+00:00",
       "last_error": null,
       "created_at": "2026-05-18T10:57:37+00:00"
     },
@@ -89,12 +89,48 @@
       "board_url": "https://job-boards.greenhouse.io/wix",
       "company": "Wix",
       "is_active": true,
-      "last_scanned_at": "2026-12-04T15:30:13.602428+00:00",
+      "last_scanned_at": "2026-12-04T16:38:45.434594+00:00",
       "last_error": null,
       "created_at": "2026-05-18T10:57:37+00:00"
     }
   ],
   "jobs": [
+    {
+      "id": 2097,
+      "company": "Anthropic",
+      "title": "Policy Communications Manager, DC",
+      "location": "Washington, DC",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5499471008",
+      "scraped_at": "2026-12-04T16:38:31+00:00",
+      "posted_at": null,
+      "relevance_score": 0,
+      "tech_score": 0,
+      "experience_score": 0,
+      "geography_score": 0,
+      "brief": "- LLM transport error: RuntimeError\n- Job retained for retry on next scan.",
+      "analyzed_at": "2026-12-04T16:39:04.578943+00:00",
+      "notified": false,
+      "dismissed": false,
+      "starred": false
+    },
+    {
+      "id": 2096,
+      "company": "Anthropic",
+      "title": "Manager, Account Executive - Strategic  AI Native Businesses",
+      "location": "San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5492007008",
+      "scraped_at": "2026-12-04T16:38:31+00:00",
+      "posted_at": null,
+      "relevance_score": 0,
+      "tech_score": 0,
+      "experience_score": 0,
+      "geography_score": 0,
+      "brief": "- LLM transport error: RuntimeError\n- Job retained for retry on next scan.",
+      "analyzed_at": "2026-12-04T16:39:04.569890+00:00",
+      "notified": false,
+      "dismissed": false,
+      "starred": false
+    },
     {
       "id": 2095,
       "company": "Riskified",
@@ -9055,42 +9091,6 @@
       "geography_score": 0,
       "brief": "- LLM transport error: RuntimeError\n- Job retained for retry on next scan.",
       "analyzed_at": "2026-10-02T13:20:31.242782+00:00",
-      "notified": false,
-      "dismissed": false,
-      "starred": false
-    },
-    {
-      "id": 1597,
-      "company": "Anthropic",
-      "title": "Research Scientist, Interpretability\n\nSan Francisco, CA",
-      "location": "",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/4980427008",
-      "scraped_at": "2026-10-01T15:06:55+00:00",
-      "posted_at": null,
-      "relevance_score": 0,
-      "tech_score": 0,
-      "experience_score": 0,
-      "geography_score": 0,
-      "brief": "- LLM transport error: RuntimeError\n- Job retained for retry on next scan.",
-      "analyzed_at": "2026-10-01T15:07:10.790277+00:00",
-      "notified": false,
-      "dismissed": false,
-      "starred": false
-    },
-    {
-      "id": 1596,
-      "company": "Anthropic",
-      "title": "Research Operations, Reinforcement Learning\n\nSan Francisco, CA",
-      "location": "",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5422117008",
-      "scraped_at": "2026-10-01T15:06:55+00:00",
-      "posted_at": null,
-      "relevance_score": 0,
-      "tech_score": 0,
-      "experience_score": 0,
-      "geography_score": 0,
-      "brief": "- LLM transport error: RuntimeError\n- Job retained for retry on next scan.",
-      "analyzed_at": "2026-10-01T15:07:10.787142+00:00",
       "notified": false,
       "dismissed": false,
       "starred": false
