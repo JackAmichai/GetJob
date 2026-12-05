@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-05T15:59:58.693727+00:00",
+  "generated_at": "2026-12-05T16:48:15.748168+00:00",
   "settings": {
     "default_location": "Israel",
     "default_email": "jackamichai@gmail.com",
@@ -13,7 +13,7 @@
     "scored_jobs": 2117,
     "high_match_jobs": 0,
     "portals_active": 7,
-    "last_scan_at": "2026-12-05T15:59:58.504394+00:00"
+    "last_scan_at": "2026-12-05T16:48:15.673206+00:00"
   },
   "portals": [
     {
@@ -23,7 +23,7 @@
       "board_url": "https://boards.greenhouse.io/anthropic",
       "company": "Anthropic",
       "is_active": true,
-      "last_scanned_at": "2026-12-05T15:59:25.455277+00:00",
+      "last_scanned_at": "2026-12-05T16:47:40.631439+00:00",
       "last_error": null,
       "created_at": "2026-05-18T10:57:37+00:00"
     },
@@ -34,7 +34,7 @@
       "board_url": "https://jobs.lever.co/lightricks",
       "company": "Lightricks",
       "is_active": true,
-      "last_scanned_at": "2026-12-05T15:59:41.495327+00:00",
+      "last_scanned_at": "2026-12-05T16:47:56.881669+00:00",
       "last_error": null,
       "created_at": "2026-05-18T10:57:37+00:00"
     },
@@ -45,7 +45,7 @@
       "board_url": "https://boards.greenhouse.io/mondaycom",
       "company": "Monday.com",
       "is_active": true,
-      "last_scanned_at": "2026-12-05T15:59:43.975853+00:00",
+      "last_scanned_at": "2026-12-05T16:47:59.350893+00:00",
       "last_error": null,
       "created_at": "2026-05-18T10:57:37+00:00"
     },
@@ -56,7 +56,7 @@
       "board_url": "https://boards.greenhouse.io/outbrain",
       "company": "Outbrain",
       "is_active": true,
-      "last_scanned_at": "2026-12-05T15:59:58.504394+00:00",
+      "last_scanned_at": "2026-12-05T16:48:15.673206+00:00",
       "last_error": null,
       "created_at": "2026-05-18T10:57:37+00:00"
     },
@@ -67,7 +67,7 @@
       "board_url": "https://boards.greenhouse.io/riskified",
       "company": "Riskified",
       "is_active": true,
-      "last_scanned_at": "2026-12-05T15:59:40.082082+00:00",
+      "last_scanned_at": "2026-12-05T16:47:57.158983+00:00",
       "last_error": null,
       "created_at": "2026-05-18T10:57:37+00:00"
     },
@@ -78,7 +78,7 @@
       "board_url": "https://boards.greenhouse.io/vercel",
       "company": "Vercel",
       "is_active": true,
-      "last_scanned_at": "2026-12-05T15:59:39.819926+00:00",
+      "last_scanned_at": "2026-12-05T16:47:57.182884+00:00",
       "last_error": null,
       "created_at": "2026-05-18T10:57:37+00:00"
     },
@@ -89,7 +89,7 @@
       "board_url": "https://job-boards.greenhouse.io/wix",
       "company": "Wix",
       "is_active": true,
-      "last_scanned_at": "2026-12-05T15:59:39.549503+00:00",
+      "last_scanned_at": "2026-12-05T16:47:56.879614+00:00",
       "last_error": null,
       "created_at": "2026-05-18T10:57:37+00:00"
     }
