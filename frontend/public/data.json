@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-05T16:48:15.748168+00:00",
+  "generated_at": "2026-12-06T16:01:52.226132+00:00",
   "settings": {
     "default_location": "Israel",
     "default_email": "jackamichai@gmail.com",
@@ -9,11 +9,11 @@
     "llm_provider": "anthropic"
   },
   "stats": {
-    "total_jobs": 2117,
-    "scored_jobs": 2117,
+    "total_jobs": 2118,
+    "scored_jobs": 2118,
     "high_match_jobs": 0,
     "portals_active": 7,
-    "last_scan_at": "2026-12-05T16:48:15.673206+00:00"
+    "last_scan_at": "2026-12-06T16:01:52.123800+00:00"
   },
   "portals": [
     {
@@ -23,7 +23,7 @@
       "board_url": "https://boards.greenhouse.io/anthropic",
       "company": "Anthropic",
       "is_active": true,
-      "last_scanned_at": "2026-12-05T16:47:40.631439+00:00",
+      "last_scanned_at": "2026-12-06T16:01:19.193937+00:00",
       "last_error": null,
       "created_at": "2026-05-18T10:57:37+00:00"
     },
@@ -34,7 +34,7 @@
       "board_url": "https://jobs.lever.co/lightricks",
       "company": "Lightricks",
       "is_active": true,
-      "last_scanned_at": "2026-12-05T16:47:56.881669+00:00",
+      "last_scanned_at": "2026-12-06T16:01:33.461686+00:00",
       "last_error": null,
       "created_at": "2026-05-18T10:57:37+00:00"
     },
@@ -45,7 +45,7 @@
       "board_url": "https://boards.greenhouse.io/mondaycom",
       "company": "Monday.com",
       "is_active": true,
-      "last_scanned_at": "2026-12-05T16:47:59.350893+00:00",
+      "last_scanned_at": "2026-12-06T16:01:37.810210+00:00",
       "last_error": null,
       "created_at": "2026-05-18T10:57:37+00:00"
     },
@@ -56,7 +56,7 @@
       "board_url": "https://boards.greenhouse.io/outbrain",
       "company": "Outbrain",
       "is_active": true,
-      "last_scanned_at": "2026-12-05T16:48:15.673206+00:00",
+      "last_scanned_at": "2026-12-06T16:01:52.123800+00:00",
       "last_error": null,
       "created_at": "2026-05-18T10:57:37+00:00"
     },
@@ -67,7 +67,7 @@
       "board_url": "https://boards.greenhouse.io/riskified",
       "company": "Riskified",
       "is_active": true,
-      "last_scanned_at": "2026-12-05T16:47:57.158983+00:00",
+      "last_scanned_at": "2026-12-06T16:01:33.791056+00:00",
       "last_error": null,
       "created_at": "2026-05-18T10:57:37+00:00"
     },
@@ -78,7 +78,7 @@
       "board_url": "https://boards.greenhouse.io/vercel",
       "company": "Vercel",
       "is_active": true,
-      "last_scanned_at": "2026-12-05T16:47:57.182884+00:00",
+      "last_scanned_at": "2026-12-06T16:01:33.517057+00:00",
       "last_error": null,
       "created_at": "2026-05-18T10:57:37+00:00"
     },
@@ -89,12 +89,30 @@
       "board_url": "https://job-boards.greenhouse.io/wix",
       "company": "Wix",
       "is_active": true,
-      "last_scanned_at": "2026-12-05T16:47:56.879614+00:00",
+      "last_scanned_at": "2026-12-06T16:01:33.161153+00:00",
       "last_error": null,
       "created_at": "2026-05-18T10:57:37+00:00"
     }
   ],
   "jobs": [
+    {
+      "id": 2118,
+      "company": "Riskified",
+      "title": "Data Engineer",
+      "location": "Tel Aviv",
+      "url": "https://www.riskified.com/careers/job-description/?gh_jid=8966741002",
+      "scraped_at": "2026-12-06T16:01:33+00:00",
+      "posted_at": null,
+      "relevance_score": 0,
+      "tech_score": 0,
+      "experience_score": 0,
+      "geography_score": 0,
+      "brief": "- LLM transport error: RuntimeError\n- Job retained for retry on next scan.",
+      "analyzed_at": "2026-12-06T16:01:52.166794+00:00",
+      "notified": false,
+      "dismissed": false,
+      "starred": false
+    },
     {
       "id": 2117,
       "company": "Vercel",
@@ -9073,24 +9091,6 @@
       "geography_score": 0,
       "brief": "- LLM transport error: RuntimeError\n- Job retained for retry on next scan.",
       "analyzed_at": "2026-10-06T13:46:13.296236+00:00",
-      "notified": false,
-      "dismissed": false,
-      "starred": false
-    },
-    {
-      "id": 1618,
-      "company": "Anthropic",
-      "title": "Director, Financial Reporting - Special Projects",
-      "location": "San Francisco, CA | Seattle, WA",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5441936008",
-      "scraped_at": "2026-10-06T13:45:39+00:00",
-      "posted_at": null,
-      "relevance_score": 0,
-      "tech_score": 0,
-      "experience_score": 0,
-      "geography_score": 0,
-      "brief": "- LLM transport error: RuntimeError\n- Job retained for retry on next scan.",
-      "analyzed_at": "2026-10-06T13:46:13.291452+00:00",
       "notified": false,
       "dismissed": false,
       "starred": false
