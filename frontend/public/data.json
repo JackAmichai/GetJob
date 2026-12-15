@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-15T02:59:21.307200+00:00",
+  "generated_at": "2026-12-15T04:27:54.795038+00:00",
   "settings": {
     "default_location": "Israel",
     "default_email": "jackamichai@gmail.com",
@@ -9,11 +9,11 @@
     "llm_provider": "anthropic"
   },
   "stats": {
-    "total_jobs": 2234,
-    "scored_jobs": 2234,
+    "total_jobs": 2235,
+    "scored_jobs": 2235,
     "high_match_jobs": 0,
     "portals_active": 7,
-    "last_scan_at": "2026-12-15T02:59:21.137215+00:00"
+    "last_scan_at": "2026-12-15T04:27:54.682556+00:00"
   },
   "portals": [
     {
@@ -23,7 +23,7 @@
       "board_url": "https://boards.greenhouse.io/anthropic",
       "company": "Anthropic",
       "is_active": true,
-      "last_scanned_at": "2026-12-15T02:58:48.197942+00:00",
+      "last_scanned_at": "2026-12-15T04:27:22.024135+00:00",
       "last_error": null,
       "created_at": "2026-05-18T10:57:37+00:00"
     },
@@ -34,7 +34,7 @@
       "board_url": "https://jobs.lever.co/lightricks",
       "company": "Lightricks",
       "is_active": true,
-      "last_scanned_at": "2026-12-15T02:59:04.415366+00:00",
+      "last_scanned_at": "2026-12-15T04:27:35.952526+00:00",
       "last_error": null,
       "created_at": "2026-05-18T10:57:37+00:00"
     },
@@ -45,7 +45,7 @@
       "board_url": "https://boards.greenhouse.io/mondaycom",
       "company": "Monday.com",
       "is_active": true,
-      "last_scanned_at": "2026-12-15T02:59:06.594166+00:00",
+      "last_scanned_at": "2026-12-15T04:27:40.513766+00:00",
       "last_error": null,
       "created_at": "2026-05-18T10:57:37+00:00"
     },
@@ -56,7 +56,7 @@
       "board_url": "https://boards.greenhouse.io/outbrain",
       "company": "Outbrain",
       "is_active": true,
-      "last_scanned_at": "2026-12-15T02:59:21.137215+00:00",
+      "last_scanned_at": "2026-12-15T04:27:54.682556+00:00",
       "last_error": null,
       "created_at": "2026-05-18T10:57:37+00:00"
     },
@@ -67,7 +67,7 @@
       "board_url": "https://boards.greenhouse.io/riskified",
       "company": "Riskified",
       "is_active": true,
-      "last_scanned_at": "2026-12-15T02:59:02.764815+00:00",
+      "last_scanned_at": "2026-12-15T04:27:36.338764+00:00",
       "last_error": null,
       "created_at": "2026-05-18T10:57:37+00:00"
     },
@@ -78,7 +78,7 @@
       "board_url": "https://boards.greenhouse.io/vercel",
       "company": "Vercel",
       "is_active": true,
-      "last_scanned_at": "2026-12-15T02:59:02.564697+00:00",
+      "last_scanned_at": "2026-12-15T04:27:36.168671+00:00",
       "last_error": null,
       "created_at": "2026-05-18T10:57:37+00:00"
     },
@@ -89,12 +89,30 @@
       "board_url": "https://job-boards.greenhouse.io/wix",
       "company": "Wix",
       "is_active": true,
-      "last_scanned_at": "2026-12-15T02:59:02.349915+00:00",
+      "last_scanned_at": "2026-12-15T04:27:35.802525+00:00",
       "last_error": null,
       "created_at": "2026-05-18T10:57:37+00:00"
     }
   ],
   "jobs": [
+    {
+      "id": 2235,
+      "company": "Anthropic",
+      "title": "Workday Business Systems Analyst, PATT",
+      "location": "San Francisco, CA | New York City, NY",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5509366008",
+      "scraped_at": "2026-12-15T04:27:22+00:00",
+      "posted_at": null,
+      "relevance_score": 0,
+      "tech_score": 0,
+      "experience_score": 0,
+      "geography_score": 0,
+      "brief": "- LLM transport error: RuntimeError\n- Job retained for retry on next scan.",
+      "analyzed_at": "2026-12-15T04:27:54.732521+00:00",
+      "notified": false,
+      "dismissed": false,
+      "starred": false
+    },
     {
       "id": 2234,
       "company": "Riskified",
@@ -9073,24 +9091,6 @@
       "geography_score": 0,
       "brief": "- LLM transport error: RuntimeError\n- Job retained for retry on next scan.",
       "analyzed_at": "2026-10-20T12:23:45.062502+00:00",
-      "notified": false,
-      "dismissed": false,
-      "starred": false
-    },
-    {
-      "id": 1735,
-      "company": "Riskified",
-      "title": "Application Security Architect",
-      "location": "Tel Aviv",
-      "url": "https://www.riskified.com/careers/job-description/?gh_jid=8891146002",
-      "scraped_at": "2026-10-19T14:09:55+00:00",
-      "posted_at": null,
-      "relevance_score": 0,
-      "tech_score": 0,
-      "experience_score": 0,
-      "geography_score": 0,
-      "brief": "- LLM transport error: RuntimeError\n- Job retained for retry on next scan.",
-      "analyzed_at": "2026-10-19T14:10:14.045487+00:00",
       "notified": false,
       "dismissed": false,
       "starred": false
