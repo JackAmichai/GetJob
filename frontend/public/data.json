@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-16T02:43:14.325342+00:00",
+  "generated_at": "2026-12-16T03:27:22.120455+00:00",
   "settings": {
     "default_location": "Israel",
     "default_email": "jackamichai@gmail.com",
@@ -9,11 +9,11 @@
     "llm_provider": "anthropic"
   },
   "stats": {
-    "total_jobs": 2251,
-    "scored_jobs": 2251,
+    "total_jobs": 2252,
+    "scored_jobs": 2252,
     "high_match_jobs": 0,
     "portals_active": 7,
-    "last_scan_at": "2026-12-16T02:43:14.189786+00:00"
+    "last_scan_at": "2026-12-16T03:27:22.015096+00:00"
   },
   "portals": [
     {
@@ -23,7 +23,7 @@
       "board_url": "https://boards.greenhouse.io/anthropic",
       "company": "Anthropic",
       "is_active": true,
-      "last_scanned_at": "2026-12-16T02:42:40.354103+00:00",
+      "last_scanned_at": "2026-12-16T03:26:48.883125+00:00",
       "last_error": null,
       "created_at": "2026-05-18T10:57:37+00:00"
     },
@@ -34,7 +34,7 @@
       "board_url": "https://jobs.lever.co/lightricks",
       "company": "Lightricks",
       "is_active": true,
-      "last_scanned_at": "2026-12-16T02:42:56.335470+00:00",
+      "last_scanned_at": "2026-12-16T03:27:05.418017+00:00",
       "last_error": null,
       "created_at": "2026-05-18T10:57:37+00:00"
     },
@@ -45,7 +45,7 @@
       "board_url": "https://boards.greenhouse.io/mondaycom",
       "company": "Monday.com",
       "is_active": true,
-      "last_scanned_at": "2026-12-16T02:42:58.720686+00:00",
+      "last_scanned_at": "2026-12-16T03:27:07.467612+00:00",
       "last_error": null,
       "created_at": "2026-05-18T10:57:37+00:00"
     },
@@ -56,7 +56,7 @@
       "board_url": "https://boards.greenhouse.io/outbrain",
       "company": "Outbrain",
       "is_active": true,
-      "last_scanned_at": "2026-12-16T02:43:14.189786+00:00",
+      "last_scanned_at": "2026-12-16T03:27:22.015096+00:00",
       "last_error": null,
       "created_at": "2026-05-18T10:57:37+00:00"
     },
@@ -67,7 +67,7 @@
       "board_url": "https://boards.greenhouse.io/riskified",
       "company": "Riskified",
       "is_active": true,
-      "last_scanned_at": "2026-12-16T02:42:55.864730+00:00",
+      "last_scanned_at": "2026-12-16T03:27:03.590322+00:00",
       "last_error": null,
       "created_at": "2026-05-18T10:57:37+00:00"
     },
@@ -78,7 +78,7 @@
       "board_url": "https://boards.greenhouse.io/vercel",
       "company": "Vercel",
       "is_active": true,
-      "last_scanned_at": "2026-12-16T02:42:55.351598+00:00",
+      "last_scanned_at": "2026-12-16T03:27:03.355295+00:00",
       "last_error": null,
       "created_at": "2026-05-18T10:57:37+00:00"
     },
@@ -89,12 +89,30 @@
       "board_url": "https://job-boards.greenhouse.io/wix",
       "company": "Wix",
       "is_active": true,
-      "last_scanned_at": "2026-12-16T02:42:54.909610+00:00",
+      "last_scanned_at": "2026-12-16T03:27:03.057969+00:00",
       "last_error": null,
       "created_at": "2026-05-18T10:57:37+00:00"
     }
   ],
   "jobs": [
+    {
+      "id": 2252,
+      "company": "Vercel",
+      "title": "Solutions Architect Lead, Japan",
+      "location": "Remote - Japan",
+      "url": "https://job-boards.greenhouse.io/vercel/jobs/6293501004",
+      "scraped_at": "2026-12-16T03:27:03+00:00",
+      "posted_at": null,
+      "relevance_score": 0,
+      "tech_score": 0,
+      "experience_score": 0,
+      "geography_score": 0,
+      "brief": "- LLM transport error: RuntimeError\n- Job retained for retry on next scan.",
+      "analyzed_at": "2026-12-16T03:27:22.054347+00:00",
+      "notified": false,
+      "dismissed": false,
+      "starred": false
+    },
     {
       "id": 2251,
       "company": "Riskified",
@@ -9073,24 +9091,6 @@
       "geography_score": 0,
       "brief": "- LLM transport error: RuntimeError\n- Job retained for retry on next scan.",
       "analyzed_at": "2026-10-21T12:33:45.525478+00:00",
-      "notified": false,
-      "dismissed": false,
-      "starred": false
-    },
-    {
-      "id": 1752,
-      "company": "Anthropic",
-      "title": "Enterprise Account Executive, Industrial",
-      "location": "London, UK",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5454169008",
-      "scraped_at": "2026-10-21T12:33:11+00:00",
-      "posted_at": null,
-      "relevance_score": 0,
-      "tech_score": 0,
-      "experience_score": 0,
-      "geography_score": 0,
-      "brief": "- LLM transport error: RuntimeError\n- Job retained for retry on next scan.",
-      "analyzed_at": "2026-10-21T12:33:45.520488+00:00",
       "notified": false,
       "dismissed": false,
       "starred": false
